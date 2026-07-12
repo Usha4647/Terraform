@@ -1,0 +1,20 @@
+# Ignore local Terraform configuration directories
+.terraform/
+
+# Ignore local state files and backups (since you use an S3 remote backend now)
+*.tfstate
+*.tfstate.*
+
+# Ignore private variable value files (CRITICAL: prevents password leaks)
+*.tfvars
+*.tfvars.json
+
+# Ignore override files
+override.tf
+override.tf.json
+_override.tf
+_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
